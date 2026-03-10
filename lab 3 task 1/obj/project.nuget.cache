@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "An3PVKyrmEs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Артём\\Desktop\\лабораторные по ЯП F#\\3 lab\\lab 3 task 1\\lab 3 task 1.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Артём\\.nuget\\packages\\fsharp.core\\10.0.103\\fsharp.core.10.0.103.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Произошла ошибка при получении данных уязвимости пакета: Не удалось загрузить индекс службы для источника https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\Артём\\Desktop\\лабораторные по ЯП F#\\3 lab\\lab 3 task 1\\lab 3 task 1.fsproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Артём\\Desktop\\лабораторные по ЯП F#\\3 lab\\lab 3 task 1\\lab 3 task 1.fsproj",
+      "targetGraphs": []
+    }
+  ]
+}
